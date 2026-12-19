@@ -6,7 +6,7 @@ Starter apps you can copy and own. Each one is its own repository. It runs on yo
 
 | Starter | Use it for | |
 |---|---|---|
-| [Astro](https://github.com/kollaite/starter-cloudflare-astro) | Websites and small apps. Astro, React and Tailwind, with an example API. **Start here if you're not sure.** | [Copy it](https://github.com/new?template_owner=kollaite&template_name=starter-cloudflare-astro) |
+| [Astro](https://github.com/kollaite/starter-cloudflare-astro) | Websites and small apps. Astro and Tailwind, with an example API. **Start here if you're not sure.** | [Copy it](https://github.com/new?template_owner=kollaite&template_name=starter-cloudflare-astro) |
 | [Astro + D1](https://github.com/kollaite/starter-cloudflare-astro-d1) | Apps that save data. The same, plus a D1 database and a notes example. | [Copy it](https://github.com/new?template_owner=kollaite&template_name=starter-cloudflare-astro-d1) |
 | [Minimal](https://github.com/kollaite/starter-cloudflare-minimal) | No framework. Plain HTML, CSS and JavaScript, with a small API. | [Copy it](https://github.com/new?template_owner=kollaite&template_name=starter-cloudflare-minimal) |
 
